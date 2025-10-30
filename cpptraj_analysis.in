@@ -1,0 +1,10 @@
+trajin tutorial.nc cdf
+
+autoimage
+
+rms first out rmsd_cpptraj.dat :1-444 byres
+atomicfluct :1-444 out rmsf_cpptraj.dat byres
+
+distance :167@NE2 :442@CU out dist_H167_cu_cpptraj.dat
+
+angle angle1 :167@NE2 :442@CU :198@NE2 out H167-Cu-H198_cpptraj.dat

@@ -1,0 +1,10 @@
+trajin white_tyr_longer_rep1_only_prod.nc
+
+autoimage 
+
+trajout white_tyr_long_rep1_5000.pdb pdb onlyframes 5000
+trajout white_tyr_long_rep1_10000.pdb pdb onlyframes 10000
+trajout white_tyr_long_rep1_15000.pdb pdb onlyframes 15000
+trajout white_tyr_long_rep1_17500.pdb pdb onlyframes 17500
+trajout white_tyr_long_rep1_20000.pdb pdb onlyframes 20000
+trajout white_tyr_long_rep1_22000.pdb pdb onlyframes 22000

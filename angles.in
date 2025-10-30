@@ -1,0 +1,8 @@
+trajin  white_tyr_longer_rep1_only_prod.nc
+
+autoimage
+
+angle angle1 :167@NE2 :442@CU :198@NE2 out H167-Cu-H198.dat
+angle angle2 :189@NE2 :442@CU :198@NE2 out H189-Cu-H198.dat
+angle angle3 :377@NE2 :443@CU :354@NE2 out H377-Cu-H354.dat
+angle angle4 :354@NE2 :443@CU :350@NE2 out H354-Cu-H350.dat

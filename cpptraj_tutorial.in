@@ -1,0 +1,32 @@
+reference white_tyr_longer_solv_0.rst
+trajin white_tyr_longer_solv_prod_191.mdcrd
+trajin white_tyr_longer_solv_prod_192.mdcrd
+trajin white_tyr_longer_solv_prod_193.mdcrd
+trajin white_tyr_longer_solv_prod_194.mdcrd
+trajin white_tyr_longer_solv_prod_195.mdcrd
+trajin white_tyr_longer_solv_prod_196.mdcrd
+trajin white_tyr_longer_solv_prod_197.mdcrd
+trajin white_tyr_longer_solv_prod_198.mdcrd
+trajin white_tyr_longer_solv_prod_199.mdcrd
+trajin white_tyr_longer_solv_prod_200.mdcrd
+trajin white_tyr_longer_solv_prod_201.mdcrd
+trajin white_tyr_longer_solv_prod_202.mdcrd
+trajin white_tyr_longer_solv_prod_203.mdcrd
+trajin white_tyr_longer_solv_prod_204.mdcrd
+trajin white_tyr_longer_solv_prod_205.mdcrd
+trajin white_tyr_longer_solv_prod_206.mdcrd
+trajin white_tyr_longer_solv_prod_207.mdcrd
+trajin white_tyr_longer_solv_prod_208.mdcrd
+trajin white_tyr_longer_solv_prod_209.mdcrd
+trajin white_tyr_longer_solv_prod_210.mdcrd
+trajin white_tyr_longer_solv_prod_211.mdcrd
+trajin white_tyr_longer_solv_prod_212.mdcrd
+trajin white_tyr_longer_solv_prod_213.mdcrd
+trajin white_tyr_longer_solv_prod_214.mdcrd
+trajin white_tyr_longer_solv_prod_215.mdcrd
+
+autoimage
+
+strip :WAT,Na+ outprefix strip nobox
+
+trajout tutorial.nc cdf

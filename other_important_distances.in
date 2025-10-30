@@ -1,0 +1,13 @@
+trajin white_tyr_longer_rep1_only_prod.nc
+
+autoimage
+
+distance :139@OD1 :6@HE21 out dist_Asp160_OD1_Gln27_1.dat
+distance :139@OD2 :6@HE21 out dist_Asp160_OD2_Gln27_1.dat
+distance :139@OD1 :6@HE22 out dist_Asp160_OD1_Gln27_2.dat
+distance :139@OD2 :6@HE22 out dist_Asp160_OD2_Gln27_2.dat
+
+distance :137@O :6@H out dist_Val158_Gln27.dat
+
+distance :165@HH2 :139@OD2 out dist_Trp186_Asp160_1.dat
+distance :165@HZ2 :139@OD1 out dist_Trp186_Asp160_2.dat
